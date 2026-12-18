@@ -1,4 +1,4 @@
-# Estudios de vivienda: Francia — Aptología (533 estudios)
+# Estudios de vivienda: Francia — Aptología (535 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -205,6 +205,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Cannes (Francia) vs Grândola (Portugal): Grândola (Portugal) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-cannes-fr-vs-grandola-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cannes-fr-vs-grandola-pt>
 - [Venta en Cannes (Francia) vs Jaén (España): Cannes (Francia) es 3,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-cannes-fr-vs-jaen-es.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cannes-fr-vs-jaen-es>
 - [Venta en Cannes (Francia) vs Kelowna (Canadá): Cannes (Francia) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-cannes-fr-vs-kelowna-ca.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cannes-fr-vs-kelowna-ca>
+- [Venta en Cannes (Francia) vs Langford (Canadá): Cannes (Francia) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-cannes-fr-vs-langford-ca.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cannes-fr-vs-langford-ca>
 - [Venta en Cannes (Francia) vs Maple Ridge (Canadá): Maple Ridge (Canadá) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-cannes-fr-vs-maple-ridge-ca.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cannes-fr-vs-maple-ridge-ca>
 - [Venta en Cannes (Francia) vs Narbonne (Francia): Cannes (Francia) es 2,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-cannes-vs-narbonne.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cannes-vs-narbonne>
 - [Venta en Cannes (Francia) vs Neuquén (Argentina): Cannes (Francia) es 3,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-cannes-fr-vs-neuquen-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cannes-fr-vs-neuquen-ar>
@@ -347,6 +348,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Le Havre (Francia) vs San Isidro (Argentina): San Isidro (Argentina) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-le-havre-fr-vs-san-isidro-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-le-havre-fr-vs-san-isidro-ar>
 - [Venta en Le Havre (Francia) vs Valladolid (España): Valladolid (España) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-le-havre-fr-vs-valladolid-es.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-le-havre-fr-vs-valladolid-es>
 - [Venta en Le Havre (Francia) vs Vicente Pires (Brasil): Vicente Pires (Brasil) es 1,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-le-havre-fr-vs-vicente-pires-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-le-havre-fr-vs-vicente-pires-br>
+- [Venta en Le Mans (Francia) vs Monterrey (México): Monterrey (México) es 1,9 veces más cara en dólares (diciembre de 2026)](comparar-venta-le-mans-fr-vs-monterrey-mx.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-le-mans-fr-vs-monterrey-mx>
 - [Venta en Le Mans (Francia) vs Paços de Ferreira (Portugal): Paços de Ferreira (Portugal) es 1,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-le-mans-fr-vs-pacos-de-ferreira-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-le-mans-fr-vs-pacos-de-ferreira-pt>
 - [Venta en Le Mans (Francia) vs Valeria del Mar (Argentina): Le Mans (Francia) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-le-mans-fr-vs-valeria-del-mar-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-le-mans-fr-vs-valeria-del-mar-ar>
 - [Venta en Le Mans (Francia) vs Valladolid (España): Valladolid (España) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-le-mans-fr-vs-valladolid-es.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-le-mans-fr-vs-valladolid-es>
