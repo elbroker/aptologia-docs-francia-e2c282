@@ -1,4 +1,4 @@
-# Estudios de vivienda: Francia — Aptología (531 estudios)
+# Estudios de vivienda: Francia — Aptología (532 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -411,6 +411,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Mérignac (Francia) vs Victoria (Canadá): Victoria (Canadá) es 1,6 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-francia-e2c282.readthedocs.io/es/latest/comparar-venta-merignac-fr-vs-victoria-ca) — estudio: <https://www.aptologia.com/estudios/comparar-venta-merignac-fr-vs-victoria-ca>
 - [Venta en Mérignac (Francia) vs Vila Verde (Portugal): Vila Verde (Portugal) es 1,2 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-francia-e2c282.readthedocs.io/es/latest/comparar-venta-merignac-fr-vs-vila-verde-pt) — estudio: <https://www.aptologia.com/estudios/comparar-venta-merignac-fr-vs-vila-verde-pt>
 - [Venta en Mérignac (Francia) vs Villa Gesell (Argentina): Mérignac (Francia) es 3,8 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-francia-e2c282.readthedocs.io/es/latest/comparar-venta-merignac-fr-vs-villa-gesell-ar) — estudio: <https://www.aptologia.com/estudios/comparar-venta-merignac-fr-vs-villa-gesell-ar>
+- [Venta en Nancy (Francia) vs Oliveira do Bairro (Portugal): Oliveira do Bairro (Portugal) es 1,8 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-francia-e2c282.readthedocs.io/es/latest/comparar-venta-nancy-fr-vs-oliveira-do-bairro-pt) — estudio: <https://www.aptologia.com/estudios/comparar-venta-nancy-fr-vs-oliveira-do-bairro-pt>
 - [Venta en Nancy (Francia) vs Port Coquitlam (Canadá): Port Coquitlam (Canadá) es 3,6 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-francia-e2c282.readthedocs.io/es/latest/comparar-venta-nancy-fr-vs-port-coquitlam-ca) — estudio: <https://www.aptologia.com/estudios/comparar-venta-nancy-fr-vs-port-coquitlam-ca>
 - [Venta en Nancy (Francia) vs Sevilla (España): Sevilla (España) es 2,0 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-francia-e2c282.readthedocs.io/es/latest/comparar-venta-nancy-fr-vs-sevilla-es) — estudio: <https://www.aptologia.com/estudios/comparar-venta-nancy-fr-vs-sevilla-es>
 - [Venta en Nancy (Francia) vs São José (Brasil): Nancy (Francia) es 1,3 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-francia-e2c282.readthedocs.io/es/latest/comparar-venta-nancy-fr-vs-sao-jose-br) — estudio: <https://www.aptologia.com/estudios/comparar-venta-nancy-fr-vs-sao-jose-br>
