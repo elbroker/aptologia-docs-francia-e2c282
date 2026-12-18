@@ -1,4 +1,4 @@
-# Estudios de vivienda: Francia — Aptología (532 estudios)
+# Estudios de vivienda: Francia — Aptología (533 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -132,6 +132,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Biarritz (Francia) vs Curitiba (Brasil): Biarritz (Francia) es 2,9 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-francia-e2c282.readthedocs.io/es/latest/comparar-venta-biarritz-fr-vs-curitiba-br) — estudio: <https://www.aptologia.com/estudios/comparar-venta-biarritz-fr-vs-curitiba-br>
 - [Venta en Biarritz (Francia) vs Funes (Argentina): Biarritz (Francia) es 3,3 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-francia-e2c282.readthedocs.io/es/latest/comparar-venta-biarritz-fr-vs-funes-ar) — estudio: <https://www.aptologia.com/estudios/comparar-venta-biarritz-fr-vs-funes-ar>
 - [Venta en Biarritz (Francia) vs La Paz (Bolivia): Biarritz (Francia) es 4,7 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-francia-e2c282.readthedocs.io/es/latest/comparar-venta-biarritz-fr-vs-la-paz-bo) — estudio: <https://www.aptologia.com/estudios/comparar-venta-biarritz-fr-vs-la-paz-bo>
+- [Venta en Biarritz (Francia) vs Maia (Portugal): Biarritz (Francia) es 1,9 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-francia-e2c282.readthedocs.io/es/latest/comparar-venta-biarritz-fr-vs-maia-pt) — estudio: <https://www.aptologia.com/estudios/comparar-venta-biarritz-fr-vs-maia-pt>
 - [Venta en Biarritz (Francia) vs Oliveira de Azeméis (Portugal): Biarritz (Francia) es 2,8 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-francia-e2c282.readthedocs.io/es/latest/comparar-venta-biarritz-fr-vs-oliveira-de-azemeis-pt) — estudio: <https://www.aptologia.com/estudios/comparar-venta-biarritz-fr-vs-oliveira-de-azemeis-pt>
 - [Venta en Biarritz (Francia) vs Puchuncaví (Chile): Biarritz (Francia) es 1,6 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-francia-e2c282.readthedocs.io/es/latest/comparar-venta-biarritz-fr-vs-puchuncavi-cl) — estudio: <https://www.aptologia.com/estudios/comparar-venta-biarritz-fr-vs-puchuncavi-cl>
 - [Venta en Biarritz (Francia) vs Santo Tirso (Portugal): Biarritz (Francia) es 2,0 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-francia-e2c282.readthedocs.io/es/latest/comparar-venta-biarritz-fr-vs-santo-tirso-pt) — estudio: <https://www.aptologia.com/estudios/comparar-venta-biarritz-fr-vs-santo-tirso-pt>
