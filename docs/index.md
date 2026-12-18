@@ -1,4 +1,4 @@
-# Estudios de vivienda: Francia — Aptología (1775 estudios)
+# Estudios de vivienda: Francia — Aptología (1776 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -292,6 +292,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Antibes (Francia) vs Posadas (Argentina): Antibes (Francia) es 3,9 veces más cara en dólares (diciembre de 2026)](comparar-venta-antibes-fr-vs-posadas-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-antibes-fr-vs-posadas-ar>
 - [Venta en Antibes (Francia) vs Póvoa de Lanhoso (Portugal): Antibes (Francia) es 1,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-antibes-fr-vs-povoa-de-lanhoso-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-antibes-fr-vs-povoa-de-lanhoso-pt>
 - [Venta en Antibes (Francia) vs Rio Grande (Brasil): Antibes (Francia) es 7,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-antibes-fr-vs-rio-grande-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-antibes-fr-vs-rio-grande-br>
+- [Venta en Antibes (Francia) vs Saint-Germain-en-Laye (Francia): Saint-Germain-en-Laye (Francia) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-antibes-vs-saint-germain-en-laye.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-antibes-vs-saint-germain-en-laye>
 - [Venta en Antibes (Francia) vs Saint-Nazaire (Francia): Antibes (Francia) es 1,9 veces más cara en dólares (diciembre de 2026)](comparar-venta-antibes-vs-saint-nazaire.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-antibes-vs-saint-nazaire>
 - [Venta en Antibes (Francia) vs Santa María (Argentina): Antibes (Francia) es 2,9 veces más cara en dólares (diciembre de 2026)](comparar-venta-antibes-fr-vs-santa-maria-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-antibes-fr-vs-santa-maria-ar>
 - [Venta en Antibes (Francia) vs Taubaté (Brasil): Antibes (Francia) es 3,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-antibes-fr-vs-taubate-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-antibes-fr-vs-taubate-br>
