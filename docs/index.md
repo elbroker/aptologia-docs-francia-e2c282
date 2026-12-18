@@ -1,4 +1,4 @@
-# Estudios de vivienda: Francia — Aptología (1776 estudios)
+# Estudios de vivienda: Francia — Aptología (1777 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -719,6 +719,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Chartres (Francia) vs Guarulhos (Brasil): Chartres (Francia) es 2,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-chartres-fr-vs-guarulhos-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-chartres-fr-vs-guarulhos-br>
 - [Venta en Chartres (Francia) vs Le Mans (Francia): Chartres (Francia) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-chartres-vs-le-mans.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-chartres-vs-le-mans>
 - [Venta en Chartres (Francia) vs Les Sables-d'Olonne (Francia): Les Sables-d'Olonne (Francia) es 1,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-chartres-vs-les-sables-d-olonne.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-chartres-vs-les-sables-d-olonne>
+- [Venta en Chartres (Francia) vs Marco de Canaveses (Portugal): Marco de Canaveses (Portugal) es 1,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-chartres-fr-vs-marco-de-canaveses-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-chartres-fr-vs-marco-de-canaveses-pt>
 - [Venta en Chartres (Francia) vs Medellín (Colombia): Chartres (Francia) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-chartres-fr-vs-medellin-co.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-chartres-fr-vs-medellin-co>
 - [Venta en Chartres (Francia) vs New Westminster (Canadá): New Westminster (Canadá) es 2,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-chartres-fr-vs-new-westminster-ca.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-chartres-fr-vs-new-westminster-ca>
 - [Venta en Chartres (Francia) vs Póvoa de Lanhoso (Portugal): Póvoa de Lanhoso (Portugal) es 1,9 veces más cara en dólares (diciembre de 2026)](comparar-venta-chartres-fr-vs-povoa-de-lanhoso-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-chartres-fr-vs-povoa-de-lanhoso-pt>
